@@ -1,0 +1,7 @@
+#Outputs
+
+State  | Red | Yellow | Green
+-------------------------------
+RED	1	0	0
+GREEN	0	0	1
+YELLOW	0	1	0
