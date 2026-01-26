@@ -43,5 +43,9 @@ module traffic_light_fsm_tb;
         $monitor("Time=%0t | R=%b Y=%b G=%b",
                  $time, red, yellow, green);
     end
+  	initial begin
+  	$dumpfile("traffic.vcd");
+	$dumpvars(0, traffic_light_fsm_tb);
+    end
 
 endmodule
