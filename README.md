@@ -17,8 +17,7 @@ This project implements an RTL-level Traffic Light Controller using a Finite Sta
 
 ## Tools Used
 - Verilog HDL
-- Icarus Verilog / ModelSim
-- GTKWave (optional)
+- EDA Playground - Icarus verilog Tool
 
 ## Verification
 A self-checking testbench validates:
